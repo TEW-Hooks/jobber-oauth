@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8">
+<title>Jobber OAuth Code</title>
+<h1>Authorization Code Received</h1>
+<script>
+  const p = new URLSearchParams(location.search);
+  const code = p.get('code') || '(missing)';
+  document.write('<p><strong>code</strong>: ' + code + '</p>');
+</script>
+<p>Copy the code above and paste it into Postman to exchange for tokens.</p>
